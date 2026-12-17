@@ -1,0 +1,6 @@
+site_name: Assistive_Switch_Interfaces
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/Assistive_Switch_Interfaces
+
+theme:
+  name: catppuccin
