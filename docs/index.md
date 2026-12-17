@@ -44,3 +44,9 @@ The firmware provides distinct keyboard events; the host operating system determ
 - [Three touch sensors](ble-3-touch-interface.md)
 
 For additional background, see the repository [README](https://github.com/mrhunsaker/Assistive_Switch_Interfaces/blob/main/README.md) and the district-oriented manual included in the repository.
+
+## Device build guides
+
+- [Expanded adaptive switch](ble-adaptive-switch-expanded-scaffold.md)
+- [Three mechanical-switch interface](ble-3-switch-interface.md)
+- [Three touch-sensor interface](ble-3-touch-interface.md)
