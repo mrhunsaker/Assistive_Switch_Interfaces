@@ -27,6 +27,10 @@ The firmware advertises as a BLE HID keyboard. Each input is intended to have in
 7. Assign the received keys in Switch Control or Switch Access.
 8. Test every input independently, including held and simultaneous-input conditions.
 
+## Device selection and compatibility
+
+- [Device selection and host compatibility](device-selection-and-host-compatibility.md) — input comparison, host-platform evidence, configuration workflow, and deployment checks.
+
 ## Accessibility and clinical setup
 
 The firmware emits keyboard events; the host operating system determines how those events map to scanning, selection, and navigation. Configure and test host switch-access settings with the intended user. Verify sensor placement, activation force, latency, accidental activation, and reliable release behavior in the actual mounting arrangement.
